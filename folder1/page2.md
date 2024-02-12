@@ -81,7 +81,7 @@ npx @vkontakte/create-vk-mini-app@1 [app-dir-name] [options]
 | **app-dir-name** | Имя папки для создаваемого приложения. |
 | **--projectName={name}** | Имя проекта  создаваемого приложения, которое будет указано в `package.json`.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.|
 | **--typescript** | Создаёт проект на TypeScript. Если этот параметр не указан, то скрипт попросит указать язык при создании приложения. |
-| **--template={template-name}**<br/>или<br/>**--t={tempalte-name}** | Структурный шаблон — набор библиотек, которые будут включены в приложение при создании. Возможные варианты: <ul><li>vkui-bridge-router</li><li>vkui-bridge</li><li>vkui-only</li></ul> |
+| <nobr>**--template={template-name}**</nobr><br/>или<br/>**--t={template-name}** | Структурный шаблон — набор библиотек, которые будут включены в приложение при создании. Возможные варианты: <ul><li>vkui-bridge-router</li><li>vkui-bridge</li><li>vkui-only</li></ul> |
 
 ### Примеры командной строки
 
@@ -105,7 +105,7 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
 
 | Параметр | Описание |
 | --- | --- |
-| <nobr>**vkui-bridge-router**</nobr> | **Рекомендуемый вариант.** Проект со следующими включенными библиотеками: <ul><li>[VKUI](https://github.com/VKCOM/VKUI) — Библиотека React-компонентов для создания UI.</li><li>[VK Bridge](https://github.com/VKCOM/vk-bridge/) — Библиотека для взаимодействия с платформой ВКонтакте.</li><li>[vk-mini-apps-router](https://github.com/VKCOM/vk-mini-apps-router) — Библиотека маршрутизации.</li></ul>В проект также подключены другие инструменты и пакеты, которые упрощают создание мини-приложений:<ul><li>vk-miniapps-deploy</li><li>VK Tunnel</li><li>@vkontakte/icons</li><li>Vite</li><li>ESlist</li><li>Eruda</li><li>React и React-DOM</ul> |
+| **<nobr>vkui-bridge-router</nobr>** | **Рекомендуемый вариант.** Проект со следующими включенными библиотеками: <ul><li>[VKUI](https://github.com/VKCOM/VKUI) — Библиотека React-компонентов для создания UI.</li><li>[VK Bridge](https://github.com/VKCOM/vk-bridge/) — Библиотека для взаимодействия с платформой ВКонтакте.</li><li>[vk-mini-apps-router](https://github.com/VKCOM/vk-mini-apps-router) — Библиотека маршрутизации.</li></ul>В проект также подключены другие инструменты и пакеты, которые упрощают создание мини-приложений:<ul><li>vk-miniapps-deploy</li><li>VK Tunnel</li><li>@vkontakte/icons</li><li>Vite</li><li>ESlist</li><li>Eruda</li><li>React и React-DOM</ul> |
 | **vkui-bridge** | Те же библиотеки и инструменты, что и при использовании **vkui-bridge-router** за исключением библиотеки маршрутизации `vk-mini-apps-router`.  |
 | **vkapp-only** | Проект со следующими библиотеками и инструментами:<ul><li>VKUI</li><li>@vkontakte/icons</li><li>React и React-DOM</li><li>Vite</li><li>ESlist</li></ul>Этот вариант не подойдёт для создания мини-приложений, так как в нём отсутствует VK Bridge — библиотека, которая необходима для взаимодействия с платформой. Используйте этот вариант для создания веб-приложений, использующих библиотеку VKUI. |
 
