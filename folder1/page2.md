@@ -52,7 +52,7 @@ npx @vkontakte/create-vk-mini-app [app-dir-name] [params]
 Если вы используете более раннюю версию Node.js, чем 18.0.0, то вам нужен пакет create-vk-mini-app  версии 1. Чтобы указать номер версии, введите `@1` после названия пакета.
 
 ```
-npx @vkontakte/create-vk-mini-app@1 [app-directory-name] [options]
+npx @vkontakte/create-vk-mini-app@1 [app-dir-name] [options]
 ```
 
 ### Дальнейшие шаги
@@ -75,14 +75,10 @@ npx @vkontakte/create-vk-mini-app@1 [app-directory-name] [options]
 
 При запуске вы можете ввести следующие параметры командной строки, чтобы указать характеристики создаваемого приложения.
 
-<table>
-  <tr>
-    <td width="200px"><strong>`app-directory-name`</strong></td>
-    <td>Имя папки для создаваемого приложения.</td>
-  </tr>
-  <tr>
-    <td><strong>--projectName=<name></strong></td>
-    <td>Имя проекта  создаваемого приложения, которое будет указано в `package.json`.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.</td>
+| Параметр | Описание |
+| --- | --- |
+| `app-dir-name` | Имя папки для создаваемого приложения. |
+| `--projectName=<name>` | Имя проекта  создаваемого приложения, которое будет указано в `package.json`.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.|
   </tr>
   <tr>
     <td><strong>--typescript</strong></td>
@@ -155,3 +151,4 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
     Запустите его, чтобы протестировать изменения: `create-vk-mini-app`.
 
 6. Отправьте MR нам на проверку.
+
