@@ -24,7 +24,7 @@
 
 * Интерактивный режим создания проекта.
 
-* Бесплатный хостинг вашего приложения при помощи [vk-mini-apps-deploy](https://dev.vk.com/ru/mini-apps/development/hosting).
+* Бесплатный хостинг вашего приложения при помощи [vk-miniapps-deploy](https://dev.vk.com/ru/mini-apps/development/hosting).
 
 ## Запуск
 
@@ -79,22 +79,13 @@ npx @vkontakte/create-vk-mini-app@1 [app-dir-name] [options]
 | Параметр | Описание |
 | --- | --- |
 | **app-dir-name** | Имя папки для создаваемого приложения. |
-| **--projectName=<name>** | Имя проекта  создаваемого приложения, которое будет указано в `package.json`.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.|
-
-  </tr>
-  <tr>
-    <td><strong>--typescript</strong></td>
-    <td>Создаёт проект на TypeScript. Если этот параметр не указан, то скрипт попросит указать язык при создании приложения.</td>
-  </tr>
-  <tr>
-    <td><strong>--t</strong> или <strong>--template</strong></td>
-    <td>Структурный шаблон — набор библиотек, которые будут включены в приложение при создании. Возможные варианты: <ul><li>vkui-bridge-router</li><li>vkui-bridge</li><li>vkui-only</li></ul></td>
-  </tr>
-</table>
+| **--projectName={name}** | Имя проекта  создаваемого приложения, которое будет указано в `package.json`.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.|
+| **--typescript** | Создаёт проект на TypeScript. Если этот параметр не указан, то скрипт попросит указать язык при создании приложения. |
+| **--template={template-name}**<br/>или<br/>**--t={tempalte-name}** | Структурный шаблон — набор библиотек, которые будут включены в приложение при создании. Возможные варианты: <ul><li>vkui-bridge-router</li><li>vkui-bridge</li><li>vkui-only</li></ul> |
 
 ### Примеры командной строки
 
-#### Пример 1 
+#### Пример 1
 
 ```
 yarn create  @vkontakte/vk-mini-app mini-app --typescript --template=vkui-bridge-router
@@ -112,20 +103,11 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
 
 ## Структурные шаблоны
 
-<table>
-  <tr>
-    <td width="220px"><strong>vkapp-router-bridge-ui</strong></td>
-    <td>вариант мини-аппа со встроенным роутером, поддерживающим анимации vkui, подключенной библиотекой vk-bridge и интерфейсом vkui</td>
-  </tr>
-  <tr>
-    <td><strong>vkapp-bridge-ui</strong></td>
-    <td>вариант мини-аппа со встроенной библиотекой vk bridge и vkui интерфейсом</td>
-  </tr>
-  <tr>
-    <td><strong>vkapp-ui</td>
-    <td>вариант веб приложения основанном на интерфейсе vkui, не является мини-аппом, так как в нем нет библиотеки vk bridge, отвечающей за связь с платформой</td>
-  </tr>
-</table>
+| Параметр | Описание |
+| --- | --- |
+| **vkui-bridge-router** | **Рекомендуемый вариант.** Проект со следующими включенными библиотеками: <ul><li>[VKUI](https://github.com/VKCOM/VKUI) — Библиотека React-компонентов для создания UI.</li><li>[VK Bridge](https://github.com/VKCOM/vk-bridge/) — Библиотека для взаимодействия с платформой ВКонтакте.</li><li>[vk-mini-apps-router](https://github.com/VKCOM/vk-mini-apps-router) — Библиотека маршрутизации.</li></ul>В проект также подключены другие инструменты и пакеты, которые упрощают создание мини-приложений:<ul><li>vk-miniapps-deploy</li><li>VK Tunnel</li><li>@vkontakte/icons</li><li>Vite</li><li>ESlist</li><li>Eruda</li><li>React и React-DOM</ul> |
+| **vkui-bridge** | Те же библиотеки и инструменты, что и при использовании **vkui-bridge-router** за исключением библиотеки маршрутизации `vk-mini-apps-router`.  |
+| **vkapp-only** | Проект со следующими библиотеками и инструментами:<ul><li>VKUI</li><li>@vkontakte/icons</li><li>React и React-DOM</li><li>Vite</li><li>ESlist</li></ul>Этот вариант не подойдёт для создания мини-приложений, так как в нём отсутствует VK Bridge — библиотека, которая необходима для взаимодействия с платформой. Используйте этот вариант для создания веб-приложений, использующих библиотеку VKUI. |
 
 ## Полезные ссылки
 
@@ -153,5 +135,4 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
     Запустите его, чтобы протестировать изменения: `create-vk-mini-app`.
 
 6. Отправьте MR нам на проверку.
-
 
