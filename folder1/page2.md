@@ -89,7 +89,7 @@ npx @vkontakte/create-vk-mini-app@1 [app-dir-name] [options]
 <td>Имя папки для создаваемого приложения.</td>
 </tr>
 <tr>
-<td><nobr><b>--projectName={name}</b></nobr></td>
+<td width="150px"><b>--projectName={name}</b></td>
 <td>Имя проекта  создаваемого приложения, которое будет указано в <code>package.json</code>.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.</td>
 </tr>
 <tr>
@@ -103,7 +103,7 @@ npx @vkontakte/create-vk-mini-app@1 [app-dir-name] [options]
 </tbody>
 </table>
 
-### Примеры командной строки
+## Примеры командной строки
 
 #### Пример 1
 
@@ -155,4 +155,5 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
     Запустите его, чтобы протестировать изменения: `create-vk-mini-app`.
 
 6. Отправьте MR нам на проверку.
+
 
