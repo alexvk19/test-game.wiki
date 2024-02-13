@@ -30,7 +30,7 @@
 
 ## Запуск
 
-#### yarn
+### yarn
 
 ```
 yarn create @vkontakte/vk-mini-app [app-dir-name] [params]
