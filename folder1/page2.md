@@ -105,12 +105,9 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
 
 ## Структурные шаблоны
 
- [VKUI](https://github.com/VKCOM/VKUI), [VK Bridge](https://github.com/VKCOM/vk-bridge/), [vk-mini-apps-router](https://github.com/VKCOM/vk-mini-apps-router), [vk-miniapps-deploy](https://github.com/VKCOM/vk-miniapps-deploy).
-
-
 | Параметр | Описание |
 | --- | --- |
-| <nobr>**vkui-bridge-router**</nobr> | **Рекомендуемый вариант.** Проект со следующими включенными библиотеками: <ul><li>[VKUI](https://github.com/VKCOM/VKUI) — Библиотека React-компонентов для создания UI.</li><li>[VK Bridge](https://github.com/VKCOM/vk-bridge/) — Библиотека для взаимодействия с платформой ВКонтакте.</li><li>[vk-mini-apps-router](https://github.com/VKCOM/vk-mini-apps-router) — Библиотека маршрутизации.</li></ul>В проект также подключены другие инструменты и пакеты, которые упрощают создание мини-приложений:<ul><li>vk-miniapps-deploy — размещения файлов мини-приложения на [хостинге ВКонтакте](https://dev.vk.com/ru/mini-apps/development/hosting).</li><li>VK Tunnel — доступ к веб-серверу, запущенному на рабочем компьютере, из глобальной сети. Необходимо для отладки.</li><li>Eruda — консоль разработчика. Используется для отладки.</li><li>@vkontakte/icons — набор иконок.</li><li>Vite — сборка приложения.</li><li>ESlist — проверка синтаксиса и правил кодирования.</li><li>React и React-DOM — стандартные React-библиотеки.</li></ul> |
+| <nobr>**vkui-bridge-router**</nobr> | Проект со следующими включенными библиотеками: <ul><li>[VKUI](https://github.com/VKCOM/VKUI) — Библиотека React-компонентов для создания UI.</li><li>[VK Bridge](https://github.com/VKCOM/vk-bridge/) — Библиотека для взаимодействия с платформой ВКонтакте.</li><li>[vk-mini-apps-router](https://github.com/VKCOM/vk-mini-apps-router) — Библиотека маршрутизации.</li></ul>**Совет.** Мы рекомендуемый именно этот вариант для создания мини-приложений.<br/><br/>В проект также подключены другие инструменты и пакеты, которые упрощают создание мини-приложений:<ul><li>vk-miniapps-deploy — размещения файлов мини-приложения на [хостинге ВКонтакте](https://dev.vk.com/ru/mini-apps/development/hosting).</li><li>VK Tunnel — доступ к веб-серверу, запущенному на рабочем компьютере, из глобальной сети. Необходимо для отладки.</li><li>Eruda — консоль разработчика. Используется для отладки.</li><li>@vkontakte/icons — набор иконок.</li><li>Vite — сборка приложения.</li><li>ESlist — проверка синтаксиса и правил кодирования.</li><li>React и React-DOM — стандартные React-библиотеки.</li></ul> |
 | **vkui-bridge** | Те же библиотеки и инструменты, что и при использовании **vkui-bridge-router** за исключением библиотеки маршрутизации `vk-mini-apps-router`. |
 | **vkapp-only** | Проект со следующими библиотеками и инструментами:<ul><li>VKUI</li><li>@vkontakte/icons</li><li>React и React-DOM</li><li>Vite</li><li>ESlist</li></ul>Этот вариант не подойдёт для создания мини-приложений, так как в нём отсутствует VK Bridge — библиотека, которая необходима для взаимодействия с платформой. Используйте этот вариант для создания веб-приложений, использующих библиотеку VKUI. |
 
@@ -140,4 +137,3 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
     Запустите его, чтобы протестировать изменения: `create-vk-mini-app`.
 
 6. Отправьте MR нам на проверку.
-
