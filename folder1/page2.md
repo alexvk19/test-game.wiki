@@ -83,7 +83,7 @@ npx @vkontakte/create-vk-mini-app@1 [app-dir-name] [options]
 | **app-dir-name** | Имя папки для создаваемого приложения. |
 | **--projectName={name}** | Имя проекта  создаваемого приложения, которое будет указано в `package.json`.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.|
 | **--typescript** | Создаёт проект на TypeScript. Если этот параметр не указан, то скрипт попросит указать язык при создании приложения. |
-| **--template={template-name}**<br/>или<br/>**--t={tempalte-name}** | Структурный шаблон — набор библиотек, которые будут включены в приложение при создании. Возможные варианты: <ul><li>vkui-bridge-router</li><li>vkui-bridge</li><li>vkui-only</li></ul> |
+| **--template={name}**<br/>или<br/>**--t={name}** | Структурный шаблон — набор библиотек, которые будут включены в приложение при создании. Возможные значения `{name}`: <ul><li>vkui-bridge-router</li><li>vkui-bridge</li><li>vkui-only</li></ul> |
 
 ### Примеры командной строки
 
@@ -137,3 +137,4 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
     Запустите его, чтобы протестировать изменения: `create-vk-mini-app`.
 
 6. Отправьте MR нам на проверку.
+
