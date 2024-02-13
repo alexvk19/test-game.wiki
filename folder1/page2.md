@@ -89,7 +89,7 @@ npx @vkontakte/create-vk-mini-app@1 [app-dir-name] [options]
 <td>Имя папки для создаваемого приложения.</td>
 </tr>
 <tr>
-<td width="150px"><b>--projectName={name}</b></td>
+<td width="210px"><b>--projectName={name}</b></td>
 <td>Имя проекта  создаваемого приложения, которое будет указано в <code>package.json</code>.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.</td>
 </tr>
 <tr>
