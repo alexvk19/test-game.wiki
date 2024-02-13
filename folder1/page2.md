@@ -85,20 +85,20 @@ npx @vkontakte/create-vk-mini-app@1 [app-dir-name] [options]
 </thead>
 <tbody>
 <tr>
-<td>**app-dir-name**</td>
+<td><b>app-dir-name</b></td>
 <td>Имя папки для создаваемого приложения.</td>
 </tr>
 <tr>
-<td><nobr>**--projectName={name}**</nobr></td>
-<td>Имя проекта  создаваемого приложения, которое будет указано в `package.json`.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.</td>
+<td><nobr><b>--projectName={name}</b></nobr></td>
+<td>Имя проекта  создаваемого приложения, которое будет указано в <code>package.json</code>.<br/>Используется в случае, когда имя папки не соответствует правилам именования npm-пакетов.</td>
 </tr>
 <tr>
-<td>**--typescript**</td>
+<td><b>--typescript</b></td>
 <td>Создаёт проект на TypeScript. Если этот параметр не указан, то скрипт попросит указать язык при создании приложения.</td>
 </tr>
 <tr>
-<td>**--template={name}**<br/>или<br/>**--t={name}**</td>
-<td>Структурный шаблон — набор библиотек, которые будут включены в приложение при создании. Возможные значения `{name}`: <ul><li>vkui-bridge-router</li><li>vkui-bridge</li><li>vkui-only</li></ul> </td>
+<td><b>--template={name}</b><br/>или<br/><b>--t={name}</b></td>
+<td>Структурный шаблон — набор библиотек, которые будут включены в приложение при создании. Возможные значения <code>{name}</code>: <ul><li>vkui-bridge-router</li><li>vkui-bridge</li><li>vkui-only</li></ul> </td>
 </tr>
 </tbody>
 </table>
@@ -155,3 +155,4 @@ yarn create  @vkontakte/vk-mini-app . --template=vkapp-bridge-ui
     Запустите его, чтобы протестировать изменения: `create-vk-mini-app`.
 
 6. Отправьте MR нам на проверку.
+
