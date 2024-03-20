@@ -93,12 +93,12 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 </thead>
 <tbody>
 <tr>
-    <td><p><abbr title="Переменная окружения"><span style="background-color: #000; color: #fff; border-radius: 2px">env</span></abbr></p>
-    <p><span class="small-badge cmdline-badge">&gt;&hellip;</span></p>
-    <p><span class="small-badge json-badge">json</span></p></td>
-    <td><p><code>PROXY_HOST</code></p>
-    <p><code>--host</code></p>
-    <p><code>host</p></td>
+    <td><p><abbr title="Переменная окружения" style="background-color: #000; color: #fff; border-radius: 2px">env</abbr><br/>
+    <abbr title="Параметр командной строки">&gt;&hellip;</abbr><br/>
+    <abbr title="Значение в файле vk-tunnel-confiig.json">json</abbr></p></td>
+    <td><p><code>PROXY_HOST</code><br/>
+    <code>--host</code><br/>
+    <code>host</p></td>
     <td>Адрес компьютера, на котором запущен локальный сервер. Значение по умолчанию: `localhost`.</td>
 </tr>
 <tr>
