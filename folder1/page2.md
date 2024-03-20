@@ -83,33 +83,6 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 
 ### Список настроек
 
-<style>
-.small-badge {
-    display: inline-block;
-    vertical-align: middle;
-    margin: 0.1rem 0.1rem;
-}
-
-.env-badge {
-    background-color: #000;
-    color: #fff;
-    border-radius: 2px;
-}
-
-.cmdline-badge {
-    background-color: #cdcdcd;
-    color: #000;
-    border-radius: 2px;
-}
-
-.json-badge {
-    background-color: #cdcdcd;
-    color: #000;
-    border-radius: 2px;
-}
-
-</style>
-
 <table>
 <thead>
 <tr>
