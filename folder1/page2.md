@@ -11,7 +11,6 @@
 ---
 
 
-
 # VK Tunnel
 
 С помощью **VK Tunnel** вы можете сделать локальный веб-сервер доступным в интернете. Это нужно при отладке и демонстрации веб-приложений.
@@ -121,7 +120,7 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 </thead>
 <tbody>
 <tr>
-    <td><p><span class="small-badge env-badge">env</span></p>
+    <td><p><abbr title="Переменная окружения"><span style="display: inline-block; vertical-align: middle; margin: 0.1rem 0.1rem; background-color: #000; color: #fff; border-radius: 2px;">env</span></abbr></p>
     <p><span class="small-badge cmdline-badge">&gt;&hellip;</span></p>
     <p><span class="small-badge json-badge">json</span></p></td>
     <td><p><code>PROXY_HOST</code></p>
