@@ -11,6 +11,7 @@
 ---
 
 
+
 # VK Tunnel
 
 С помощью **VK Tunnel** вы можете сделать локальный веб-сервер доступным в интернете. Это нужно при отладке и демонстрации веб-приложений.
@@ -83,6 +84,33 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 
 ### Список настроек
 
+<style>
+.small-badge {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0.1rem 0.1rem;
+}
+
+.env-badge {
+    background-color: #000;
+    color: #fff;
+    border-radius: 2px;
+}
+
+.cmdline-badge {
+    background-color: #cdcdcd;
+    color: #000;
+    border-radius: 2px;
+}
+
+.json-badge {
+    background-color: #cdcdcd;
+    color: #000;
+    border-radius: 2px;
+}
+
+</style>
+
 <table>
 <thead>
 <tr>
@@ -93,17 +121,21 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 </thead>
 <tbody>
 <tr>
-    <td></td>
-    <td>`PROXY_HOST`<br/>
-    `--host`<br/>
-    `host`</td>
+    <td><p><span class="small-badge env-badge">env</span></p>
+    <p><span class="small-badge cmdline-badge">&gt;&hellip;</span></p>
+    <p><span class="small-badge json-badge">json</span></p></td>
+    <td><p><code>PROXY_HOST</code></p>
+    <p><code>--host</code></p>
+    <p><code>host</p></td>
     <td>Адрес компьютера, на котором запущен локальный сервер. Значение по умолчанию: `localhost`.</td>
 </tr>
 <tr>
-    <td></td>
-    <td>`PROXY_PORT`<br/>
-    `--port`<br/>
-    `port`</td>
+    <td><p><span class="small-badge env-badge">env</span></p>
+    <p><span class="small-badge cmdline-badge">&gt;&hellip;</span></p>
+    <p><span class="small-badge json-badge">json</span></p></td>
+    <td><p><code>PROXY_PORT</code></p>
+    <p><code>--port</code></p>
+    <p><code>port</code></p></td>
     <td>Порт, на котором запущен локальный сервер. Значение по умолчанию: `10888`. </td>
 </tr>
 </tbody>
@@ -176,4 +208,3 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 * [Примеры мини-приложений](https://dev.vk.com/mini-apps/examples)
 
 * [Сообщество разработчиков мини-приложений ВКонтакте](https://vk.com/vkappsdev)
-
