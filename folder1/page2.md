@@ -83,38 +83,6 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 
 ### Список настроек
 
-<table>
-<thead>
-<tr>
-<th></th>
-<th>Настройки</th>
-<th>Описание<th>
-</tr>
-</thead>
-<tbody>
-<tr>
-    <td><p>
-    <abbr title="Переменная окружения">env</abbr><br/>
-    <abbr title="Параметр командной строки">&gt;&hellip;</abbr><br/>
-    <abbr title="Значение в файле vk-tunnel-confiig.json">json</abbr>
-    </p></td>
-    <td><p><code>PROXY_HOST</code><br/>
-    <code>--host</code><br/>
-    <code>host</code></p></td>
-    <td>Адрес компьютера, на котором запущен локальный сервер. Значение по умолчанию: `localhost`.</td>
-</tr>
-<tr>
-    <td><p><span class="small-badge env-badge">env</span></p>
-    <p><span class="small-badge cmdline-badge">&gt;&hellip;</span></p>
-    <p><span class="small-badge json-badge">json</span></p></td>
-    <td><p><code>PROXY_PORT</code></p>
-    <p><code>--port</code></p>
-    <p><code>port</code></p></td>
-    <td>Порт, на котором запущен локальный сервер. Значение по умолчанию: `10888`. </td>
-</tr>
-</tbody>
-</table>
-
 | | Настройка | Описание |
 | --- | --- |  --- |
 | <abbr title="Переменная окружения">env</abbr><br/><abbr title="Параметр командной строки">&gt;&hellip;</abbr><br/><abbr title="Значение в файле vk-tunnel-confiig.json">json</abbr> | <code>PROXY_HOST</code><br/><code>--host</code><br/><code>host</code> | Адрес компьютера, на котором запущен локальный сервер. Значение по умолчанию: `localhost`. |
@@ -131,7 +99,7 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 | Настройка | Описание |
 | --- |  --- |
 | `app_id` | Идентификатор разрабатываемого мини-приложения или игры ВКонтакте. Вы можете найти его в настройках мини-приложения или игры. |
-| `endpoints` | Массив, в котором вы указываете список платформ, а также [группы тестировщиков](mini-apps/management/testing), для которых будет использоваться сгенерированный адрес. ВКонтакте автоматически установит этот адрес в [настройках приложения](mini-apps/management/settings) и [тестовых групп](mini-apps/management/testing).<p>Первые элементы массива — одна или несколько строк, которые указывают платформы:</p><ul><li><code>mobile</code> — мобильное приложение ВКонтакте.</li><li><code>mvk</code> — мобильная версия сайта.</li><li><code>web</code> — десктопная версия сайта.</li></ul><p>Далее вы можете указать группы тестировщиков в формате <code>testing_group:название-группы</code>. Пример использования в JSON-файле — [ниже](#Пример%20JSON-файла).</p><p>Тестовые группы используются только для мини-приложений. Игры их не поддерживают.</p><p>Указать можно не более трёх групп. Если указать больше, адрес не будет заменён ни для одной из групп.</p> |
+| `endpoints` | Массив, в котором вы указываете список платформ, а также [группы тестировщиков](https://dev.vk.com/mini-apps/management/testing), для которых будет использоваться сгенерированный адрес. ВКонтакте автоматически установит этот адрес в [настройках приложения](https://dev.vk.com/mini-apps/management/settings) и [тестовых групп](https://dev.vk.com/mini-apps/management/testing).<p>Первые элементы массива — одна или несколько строк, которые указывают платформы:</p><ul><li><code>mobile</code> — мобильное приложение ВКонтакте.</li><li><code>mvk</code> — мобильная версия сайта.</li><li><code>web</code> — десктопная версия сайта.</li></ul><p>Далее вы можете указать группы тестировщиков в формате <code>testing_group:название-группы</code>. Пример использования в JSON-файле — [ниже](#Пример%20JSON-файла).</p><p>Тестовые группы используются только для мини-приложений. Игры их не поддерживают.</p><p>Указать можно не более трёх групп. Если указать больше, адрес не будет заменён ни для одной из групп.</p> |
 
 ### Пример JSON-файла
 
@@ -163,7 +131,7 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 
 #### `Error: Пользователь не является создателем приложения`
 
-Убедитесь, что вас добавили в [администраторы](mini-apps/management/admin) мини-приложения или игры.
+Убедитесь, что вас добавили в [администраторы](https://dev.vk.com/mini-apps/management/admin) мини-приложения или игры.
 
 Если вы списке администраторов приложения:
 
