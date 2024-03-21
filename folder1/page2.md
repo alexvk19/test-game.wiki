@@ -19,12 +19,13 @@ VK Tunnel предоставляет доступ к локальному сер
 
 ## Установка
 
-##### yarn
+#### yarn
 
 ```
 yarn global add @vkontakte/vk-tunnel
 ```
-##### npm
+
+#### npm
 
 ```
 npm install @vkontakte/vk-tunnel -g
@@ -56,7 +57,8 @@ npm install @vkontakte/vk-tunnel -g
 
 4. Выполните сборку с помощью команды `yarn run build` или `npm run build`.
 
-5. Установите изменённый пакет с помощью `yarn link` или `npm link`.
+5. Установите изменённый пакет с помощью `yarn link` или `npm link`.    
+
     Запустите его, чтобы протестировать изменения: `vk-tunnel`.
 
 6. Отправьте MR нам на проверку.
