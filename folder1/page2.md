@@ -19,11 +19,15 @@ VK Tunnel предоставляет доступ к локальному сер
 
 ## Установка
 
-```yarn
+#### yarn
+
+```
 yarn global add @vkontakte/vk-tunnel
 ```
 
-```npm
+#### npm
+
+```
 npm install @vkontakte/vk-tunnel -g
 ```
 
