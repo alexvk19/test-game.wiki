@@ -93,12 +93,14 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 </thead>
 <tbody>
 <tr>
-    <td><p><abbr title="Переменная окружения">env</abbr><br/>
+    <td><p>
+    <abbr title="Переменная окружения">env</abbr><br/>
     <abbr title="Параметр командной строки">&gt;&hellip;</abbr><br/>
-    <abbr title="Значение в файле vk-tunnel-confiig.json">json</abbr></p></td>
-    <td><p><abbr title="Переменная окружения"><code>PROXY_HOST</code></abbr><br/>
-    <abbr title="Параметр командной строки"><code>--host</code></abbr><br/>
-    <abbr title="Значение в файле vk-tunnel-confiig.json"><code>host</code></abbr></p></td>
+    <abbr title="Значение в файле vk-tunnel-confiig.json">json</abbr>
+    </p></td>
+    <td><p><code>PROXY_HOST</code><br/>
+    <code>--host</code><br/>
+    <code>host</code></p></td>
     <td>Адрес компьютера, на котором запущен локальный сервер. Значение по умолчанию: `localhost`.</td>
 </tr>
 <tr>
@@ -115,7 +117,7 @@ vk-tunnel --insecure=1 --http-protocol=https --ws-protocol=wss --host=localhost 
 
 | | Настройка | Описание |
 | --- | --- |  --- |
-| env&#x0d;&#x0a;>&hellip;&#x0d;&#x0a;json|`PROXY_HOST`&#x0d;&#x0a;`--host`&#x0d;&#x0a; `host` | Адрес компьютера, на котором запущен локальный сервер. Значение по умолчанию: `localhost`. |
+| <abbr title="Переменная окружения">env</abbr><br/><abbr title="Параметр командной строки">&gt;&hellip;</abbr><br/><abbr title="Значение в файле vk-tunnel-confiig.json">json</abbr> |`PROXY_HOST`&#x0d;&#x0a;`--host`&#x0d;&#x0a; `host` | Адрес компьютера, на котором запущен локальный сервер. Значение по умолчанию: `localhost`. |
 | env&#x0d;&#x0a;>&hellip;&#x0d;&#x0a;json|`PROXY_PORT`&#x0d;&#x0a;`--port`&#x0d;&#x0a;`port` | Порт, на котором запущен локальный сервер. Значение по умолчанию: `10888`. |
 | env&#x0d;&#x0a;>&hellip;&#x0d;&#x0a;json|`PROXY_HTTP_PROTO`&#x0d;&#x0a;`--http-protocol`&#x0d;&#x0a;`http-protocol` | Схема для протокола HTTP. Возможные значения:&#x0d;&#x0a; &nbsp;&nbsp; &bull; `http` — нешифрованное соединение (используется по умолчанию).&#x0d;&#x0a; &nbsp;&nbsp; &bull; `https` — шифрованное соединение. |
 | env&#x0d;&#x0a;>&hellip;&#x0d;&#x0a;json|`PROXY_WS_PROTO`&#x0d;&#x0a;`--ws-protocol`&#x0d;&#x0a;`wss-protocol` | Схема для WebSocket-протокола. Возможные значения:&#x0d;&#x0a; &nbsp;&nbsp; &bull; `ws` — нешифрованное соединение (используется по умолчанию).&#x0d;&#x0a; &nbsp;&nbsp; &bull; `wss` — шифрованное соединение. |
